@@ -1,70 +1,144 @@
-BI\_Kelompok04\_Superstore
+\# BI\_Kelompok04\_Superstore
 
-Praktikum Kecerdasan Bisnis Kelompok 04
 
-Repository ini berisi hasil Praktikum Kecerdasan Bisnis menggunakan
 
-Microsoft Power BI dengan dataset Sample Superstore.
+\## Praktikum Kecerdasan Bisnis — Kelompok 04
 
-Struktur Folder
 
-01\_Data\_raw
 
-Dataset Sample Superstore yang digunakan dalam proses analisis.
+Repository ini berisi dokumentasi dan hasil pengerjaan Praktikum Kecerdasan Bisnis Kelompok 04 menggunakan Microsoft Power BI dengan dataset Sample Superstore.
 
-03\_Pbix
 
-File Power BI hasil praktikum, termasuk Praktikum 10, 11, dan 14 (M14
 
-Kelompok 04).
+Repository mencakup Praktikum 10, 11, 12, 13, dan 14.
 
-04\_Output
 
-Screenshot, hasil visualisasi, dan bukti pengujian dari setiap
 
-praktikum, termasuk Praktikum 10, 11, dan 14.
+\## Struktur Folder
 
-06\_Documentation
 
-Laporan serta dokumentasi Praktikum 9, 10, 11, dan 14.
 
-Analisis yang Dilakukan
+\### 01\_Data\_raw
 
-\- Data Cleaning dan Power Query
+Berisi dataset mentah Sample Superstore yang digunakan sebagai sumber data analisis.
 
-\- Data Dictionary
 
-\- Data Modeling dan Relationship
 
-\- DAX dan Validasi KPI
+\### 03\_Pbix
 
-\- Dashboard Power BI
+Berisi file Power BI (.pbix) hasil pengerjaan Praktikum 10 sampai Praktikum 14.
 
-\- Return Rate
 
-\- Anomaly Detection
 
-\- Decomposition Tree
+File Praktikum 14:
 
-\- Key Influencers
+\- M14\_Kelompok04.pbix
 
-\- AI Insight Audit
 
-\- Row-Level Security (RLS)
 
-\- Dynamic dan Static RLS
+File ini memuat hasil pengembangan model data, dashboard, pengaturan keamanan, serta validasi dan audit model Power BI.
 
-\- Coverage dan Outcome Analysis
 
-\- Validasi Keamanan Akses Data
 
-Kelompok
+\### 04\_Output
 
-Kelompok 04 --- Informatika
+Berisi screenshot dan bukti visualisasi hasil pengerjaan praktikum.
 
-Keterangan
 
-Repository ini digunakan untuk dokumentasi dan pengumpulan hasil
 
-praktikum kelompok.
+Dokumentasi Praktikum 14 meliputi:
+
+\- Audit privasi dan minimisasi PII.
+
+\- Model View dan Relationship.
+
+\- Pemetaan UserAccess.
+
+\- Pengujian Dynamic dan Static Row-Level Security (RLS).
+
+\- Pengujian akses berdasarkan wilayah.
+
+\- Bukti ekspor data Central, East, South, dan West.
+
+\- Konfigurasi dan validasi keamanan model.
+
+
+
+\### 06\_Documentation
+
+Berisi laporan, dokumentasi teknis, hasil audit, workbook pengujian, dan file pendukung Praktikum 10 sampai Praktikum 14.
+
+
+
+Dokumentasi Praktikum 14 meliputi:
+
+\- Audit Privasi, RLS, dan Bias.
+
+\- Ekspor Coverage Sub-Category.
+
+\- Hasil ekspor RLS Central.
+
+\- Hasil ekspor RLS East.
+
+\- Hasil ekspor RLS South.
+
+\- Hasil ekspor RLS West.
+
+\- Workbook M14\_Hasil\_Uji\_PBIX.xlsx.
+
+
+
+\## Analisis yang Dilakukan
+
+
+
+\- Data Cleaning dan Power Query.
+
+\- Data Dictionary.
+
+\- Data Modeling dan Relationship.
+
+\- DAX dan Validasi KPI.
+
+\- Dashboard Power BI.
+
+\- Return Rate.
+
+\- Anomaly Detection.
+
+\- Decomposition Tree.
+
+\- Key Influencers.
+
+\- AI Insight Audit.
+
+\- Audit Privasi dan Minimisasi PII.
+
+\- Dynamic dan Static Row-Level Security.
+
+\- Validasi UserAccess dan Regional Security.
+
+\- Coverage dan Bias Analysis.
+
+\- Audit Model dan Relationship Metadata.
+
+
+
+\## Kelompok
+
+
+
+Kelompok 04 — Informatika
+
+
+
+\## Keterangan
+
+
+
+Repository ini digunakan sebagai dokumentasi, arsip pengerjaan, dan pengumpulan hasil Praktikum Kecerdasan Bisnis Kelompok 04.
+
+
+
+Dokumentasi diperbarui hingga Praktikum 14.
 
